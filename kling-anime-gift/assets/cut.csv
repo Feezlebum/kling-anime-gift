@@ -1,0 +1,9 @@
+shot,clip,generated_s,in_frame,frames,caption_in,caption_out,caption
+01,01-window.mp4,4,0,96,,,
+02,02-gran.mp4,5,0,120,0.5,3.1,I'll just straighten that edge.
+03,03-reaction.mp4,4,0,96,0.4,2.8,You said that last year.
+04,04-slice.mp4,7,6,144,0.7,3.4,Secret technique! Paper-thin slice!
+05,05-flurry.mp4,6,4,120,,,
+06,06-crumb.mp4,4,0,96,1.0,3.4,"Well, it's straight."
+07,07-plate.mp4,5,0,120,0.55,3.7,I saved you the best bit.
+08,08-gleam.mp4,4,4,72,1.05,2.8,"Gran, no!"

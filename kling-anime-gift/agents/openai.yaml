@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kling Anime Gift"
+  short_description: "Turn a family joke into a short anime with Kling"
+  default_prompt: "Use $kling-anime-gift to help me turn a family tradition into a funny Christmas anime. Guide me one decision at a time."
